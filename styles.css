@@ -144,8 +144,8 @@ svg { width: 1.1em; height: 1.1em; fill: none; stroke: currentColor; stroke-widt
   border: 1px dashed rgba(200, 240, 49, .35);
 }
 .hero__photo img {
-  width: min(340px, 70vw); aspect-ratio: 1; object-fit: cover; border-radius: 50%;
-  border: 8px solid var(--lime);
+  width: min(240px, 60vw); aspect-ratio: 1; object-fit: cover; border-radius: 50%;
+  border: 6px solid var(--lime);
 }
 
 .facts { background: var(--navy-2); border-top: 1px solid rgba(255,255,255,.05); }
@@ -186,12 +186,10 @@ svg { width: 1.1em; height: 1.1em; fill: none; stroke: currentColor; stroke-widt
 .project__media img { width: 100%; height: 100%; object-fit: cover; object-position: top left; transition: transform .5s; }
 .project:hover .project__media img { transform: scale(1.03); }
 .project__body { padding: clamp(1.5rem, 3vw, 2.5rem); display: flex; flex-direction: column; justify-content: center; }
-.project__body h3, .project--small h3 { font-size: 1.5rem; margin-bottom: .75rem; }
+.project__body h3 { font-size: 1.5rem; margin-bottom: .75rem; }
+.project--featured:last-child { margin-bottom: 0; }
 .project__meta { font: 500 .72rem var(--font-mono); letter-spacing: .14em; text-transform: uppercase; color: var(--label); margin-bottom: .6rem; }
 .project__links { display: flex; gap: 1.5rem; margin-top: .5rem; }
-.project-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
-.project--small { padding: clamp(1.5rem, 3vw, 2rem); display: flex; flex-direction: column; }
-.project--small .link { margin-top: auto; }
 .link {
   display: inline-flex; align-items: center; gap: .35rem; font-weight: 600; text-decoration: none; color: var(--text);
   border-bottom: 2px solid var(--lime); padding-bottom: 2px; width: fit-content;
@@ -285,8 +283,9 @@ svg { width: 1.1em; height: 1.1em; fill: none; stroke: currentColor; stroke-widt
   .container { padding: 0 16px; }
   .hero__inner { grid-template-columns: 1fr; gap: 2.5rem; }
   .hero__photo { order: -1; }
-  .hero__photo img { width: 200px; border-width: 6px; }
-  .cards, .project-grid, .skills { grid-template-columns: 1fr; }
+  .hero__photo img { width: 140px; border-width: 5px; }
+  .hero__photo::before { inset: -10px; }
+  .cards, .skills { grid-template-columns: 1fr; }
   .footer__inner { flex-direction: column; text-align: center; }
 }
 @media (prefers-reduced-motion: reduce) {
