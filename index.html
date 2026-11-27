@@ -1,327 +1,279 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="de">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Petar Petrov – Web Developer (Vue &amp; Laravel).">
-  <meta name="color-scheme" content="light dark">
-  <title>Petar Petrov – Web Developer (Vue &amp; Laravel)</title>
-  <link rel="icon" href="Bilder/logo.png" type="image/png">
-
+  <title>Petar Petrov · Web, Digital &amp; KI-gestütztes Design</title>
+  <meta name="description" content="Petar Petrov – Fachinformatiker Anwendungsentwicklung (IHK). Web- und Mobile-Apps, WordPress und KI-gestütztes Design aus der Schweiz.">
+  <meta name="theme-color" content="#0f1729">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Petar Petrov · Web, Digital & KI-gestütztes Design">
+  <meta property="og:description" content="Web- und Mobile-Apps, WordPress und KI-gestütztes Design. Fachinformatiker AE (IHK).">
+  <meta property="og:image" content="assets/petar.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f1729'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='28' fill='%23c8f031'%3EPP%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
-
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="media.css">
-
-  <script src="navbarScroll.js" defer></script>
-  <script src="hamburger.js" defer></script>
-  <script src="downScroolls.js" defer></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
 </head>
-
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip" href="#main">Zum Inhalt springen</a>
 
-  <!-- Header section -->
-  <header id="navbar_scroll" class="header">
-    <nav class="navbar" aria-label="Main">
-      <a href="#home" class="nav-logo">PETAR</a>
-
-      <button class="hamburger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
-        <span class="bar"></span>
-        <span class="bar"></span>
-        <span class="bar"></span>
-      </button>
-
-      <ul class="nav-menu" id="nav-menu">
-        <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
-        <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
-        <li class="nav-item"><a href="#certificates" class="nav-link">Certificates</a></li>
-        <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
-        <li class="nav-item">
-          <a href="email/index.html" class="nav-link nav-link--cta">Contact</a>
-        </li>
-      </ul>
-    </nav>
+  <header class="nav" id="top">
+    <div class="container nav__inner">
+      <a class="brand" href="#top" aria-label="Petar Petrov, zum Seitenanfang">
+        <span class="brand__mark">PP</span><span class="brand__name">Petar Petrov</span>
+      </a>
+      <nav aria-label="Hauptnavigation">
+        <ul class="nav__links" id="nav-links">
+          <li><a href="#profil">Profil</a></li>
+          <li><a href="#projekte">Projekte</a></li>
+          <li><a href="#erfahrung">Erfahrung</a></li>
+          <li><a href="#kenntnisse">Kenntnisse</a></li>
+          <li><a class="btn btn--small btn--lime" href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+      <div class="nav__actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Farbschema wechseln">
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <button class="icon-btn nav__burger" id="nav-toggle" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="nav-links">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
   </header>
 
   <main id="main">
-    <!-- Home section -->
-    <section class="home_section" id="home" aria-labelledby="animate-2">
-      <div class="home_inner">
-        <div class="left_home_section">
-          <div class="info">
-            <p id="animate-1" class="hero-kicker">Hello, my name is</p>
-            <h1 id="animate-2" class="name">Petar Petrov</h1>
-            <p id="animate-3" class="hero-lead">Web Developer focused on Vue &amp; Laravel.</p>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="eyebrow eyebrow--lime">Portfolio</p>
+          <h1>Petar Petrov</h1>
+          <p class="hero__role">Web, Digital &amp; KI-gestütztes Design</p>
+          <p class="hero__lead">Ich entwickle Web- und Mobile-Apps, setze WordPress-Websites um und gestalte Designs und Content mit KI: schnell, sorgfältig und markengerecht.</p>
+          <div class="hero__cta">
+            <a class="btn btn--lime" href="#projekte">Projekte ansehen
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="btn btn--ghost-dark" href="#kontakt">Kontakt aufnehmen</a>
           </div>
-
-          <div class="buttons">
-            <a class="btn btn--primary" href="Bilder/Lebenslauf_Petar_Petrov_IT.pdf" target="_blank" rel="noopener">
-              <i class="fas fa-file-alt" aria-hidden="true"></i> Show CV
-            </a>
-            <a class="btn btn--ghost" href="email/index.html">
-              <i class="fas fa-envelope" aria-hidden="true"></i> Contact me
-            </a>
-          </div>
-
-          <ul class="icons" aria-label="Social profiles">
-            <li>
-              <a class="social" href="https://www.linkedin.com/in/petar-petrov-857486253/" target="_blank" rel="noopener" aria-label="LinkedIn profile">
-                <img src="Bilder/linkedin.png" alt="" width="128" height="128">
-              </a>
-            </li>
-            <li>
-              <a class="social" href="https://www.github.com/PetarAtanasov" target="_blank" rel="noopener" aria-label="GitHub profile">
-                <img src="Bilder/github.png" alt="" width="128" height="128">
-              </a>
-            </li>
-            <li>
-              <a class="social" href="https://www.facebook.com/profile.php?id=100000562401580" target="_blank" rel="noopener" aria-label="Facebook profile">
-                <img src="Bilder/facebook.png" alt="" width="128" height="128">
-              </a>
-            </li>
+          <ul class="hero__social" aria-label="Profile">
+            <li><a href="https://www.linkedin.com/in/petar-petrov-857486253/" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></a></li>
+            <li><a href="https://github.com/PetarAtanasov" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.9a3.4 3.4 0 0 0-.9-2.6c3.1-.3 6.4-1.5 6.4-7A5.4 5.4 0 0 0 20 4.8 5 5 0 0 0 19.9 1S18.7.7 16 2.5a13.4 13.4 0 0 0-7 0C6.3.7 5.1 1 5.1 1A5 5 0 0 0 5 4.8a5.4 5.4 0 0 0-1.5 3.7c0 5.5 3.3 6.7 6.4 7a3.4 3.4 0 0 0-.9 2.6V22"/></svg></a></li>
+            <li><a href="mailto:petar.petrov@mail.ch" aria-label="E-Mail">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></a></li>
           </ul>
         </div>
-
-        <div class="right_home_section">
-          <img class="hero" src="Bilder/hero_img.png" alt="Illustration of a developer working at a desk with HTML and CSS code on the screens" width="411" height="429" fetchpriority="high">
+        <div class="hero__photo">
+          <img src="assets/petar.jpg" width="480" height="480" alt="Porträt von Petar Petrov">
         </div>
       </div>
-    </section>
-
-    <!-- About section -->
-    <section class="container_about section" id="about" aria-labelledby="about-title">
-      <div class="container">
-        <div class="petar_bild reveal">
-          <img class="petar_picture" src="Bilder/Petar.jpg" alt="Portrait of Petar Petrov" width="600" height="867" loading="lazy" decoding="async">
-        </div>
-        <div class="about-text reveal">
-          <h2 class="about_title" id="about-title">About me</h2>
-          <p class="about-body">
-            I’m a web developer specializing in <span class="brand-vue">Vue</span> and <span class="brand-laravel">Laravel</span>.<br> I’m currently
-            working at a company that develops game-based solutions for recruitment
-            and employer branding.<br> As part of the development team, I create interactive
-            and user-friendly web applications that transform complex processes into
-            engaging digital experiences.<br>I bring real-world project experience,
-            strong teamwork skills, and a passion for clean, modern web development.
-          </p>
-        </div>
-      </div>
-
-      <div class="skills_section reveal">
-        <h3 class="skills_name">Skills</h3>
-        <ul class="skills_icon_container">
-          <li class="html_icon"><img class="icon_img" src="iconsSkills/icons8-html-96.png" alt="" width="96" height="96" loading="lazy"><span class="icon_name">HTML</span></li>
-          <li class="html_icon"><img class="icon_img" src="iconsSkills/icons8-css-100.png" alt="" width="100" height="100" loading="lazy"><span class="icon_name">CSS</span></li>
-          <li class="html_icon"><img class="icon_img" src="iconsSkills/icons8-javascript-96.png" alt="" width="96" height="96" loading="lazy"><span class="icon_name">JavaScript</span></li>
-          <li class="html_icon"><img class="icon_img" src="iconsSkills/icons8-vue-js-96.png" alt="" width="96" height="96" loading="lazy"><span class="icon_name">Vue</span></li>
-          <li class="html_icon"><img class="icon_img" src="iconsSkills/laravel.png" alt="" width="128" height="132" loading="lazy"><span class="icon_name">Laravel</span></li>
-          <li class="html_icon"><img class="icon_img" src="iconsSkills/icons8-bootstrap-96.png" alt="" width="96" height="96" loading="lazy"><span class="icon_name">Bootstrap</span></li>
-          <li class="html_icon"><img class="icon_img" src="iconsSkills/icons8-github-96.png" alt="" width="96" height="96" loading="lazy"><span class="icon_name">GitHub</span></li>
-          <li class="html_icon"><img class="icon_img" src="iconsSkills/icons8-sql-100.png" alt="" width="100" height="100" loading="lazy"><span class="icon_name">SQL</span></li>
+      <div class="facts">
+        <ul class="container facts__list">
+          <li><span class="facts__k">Abschluss</span>Fachinformatiker AE (IHK)</li>
+          <li><span class="facts__k">Standort</span>Schweiz · Aufenthalt B</li>
+          <li><span class="facts__k">Methodik</span>Scrum-zertifiziert (EXIN)</li>
+          <li><span class="facts__k">Sprachen</span>DE · EN · BG · RU</li>
         </ul>
       </div>
     </section>
 
-    <!-- Certificates section -->
-    <section id="certificates" class="certificates_js section section--tinted" aria-labelledby="certificates-title">
-      <div class="section-head">
-        <h2 class="certificates_name section-title" id="certificates-title">Certificates</h2>
-      </div>
-
-      <div class="container_info">
-        <article class="information_container reveal">
-          <h3 class="text_inside_certificates">JavaScript Basics</h3>
-          <ul class="text_certificate scroll-area" tabindex="0" role="region" aria-label="JavaScript Basics – topics">
-            <li>First Steps In Coding</li>
-            <li>Conditional Statements</li>
-            <li>For-Loop, While Loop</li>
-            <li>Nested Loops</li>
-            <li>More...</li>
-          </ul>
-          <a class="button_certificate btn btn--small" href="Bilder/Programming.pdf" target="_blank" rel="noopener">Show certificate</a>
-        </article>
-
-        <article class="information_container reveal">
-          <h3 class="text_inside_certificates">HTML and CSS</h3>
-          <ul class="text_certificate scroll-area" tabindex="0" role="region" aria-label="HTML and CSS – topics">
-            <li>Introduction to HTML &amp; CSS</li>
-            <li>Exercise: HTML &amp; CSS</li>
-            <li>Typography in CSS</li>
-            <li>Exercise: Typography in CSS</li>
-            <li>Box Model &amp; Position</li>
-            <li>Exercise: CSS Box Model</li>
-            <li>CSS Layout - Flexbox</li>
-            <li>Exercise: Flexbox</li>
-          </ul>
-        </article>
-
-        <article class="information_container reveal">
-          <h3 class="text_inside_certificates">JavaScript Fundamentals</h3>
-          <ul class="text_certificate scroll-area" tabindex="0" role="region" aria-label="JavaScript Fundamentals – topics">
-            <li>Basic Syntax, Conditional Statements and Loops</li>
-            <li>Git and GitHub</li>
-            <li>Data Types and Variables</li>
-            <li>Arrays</li>
-            <li>HTML &amp; CSS Basics</li>
-            <li>Functions and more...</li>
-          </ul>
-          <a class="softuni"
-            href="https://softuni.bg/trainings/4382/programming-fundamentals-with-javascript-january-2024"
-            target="_blank" rel="noopener">SoftUni University</a>
-        </article>
-
-        <article class="information_container reveal">
-          <h3 class="text_inside_certificates">JavaScript Advanced</h3>
-          <ul class="text_certificate scroll-area" tabindex="0" role="region" aria-label="JavaScript Advanced – topics">
-            <li>Resources</li>
-            <li>Arrays and Nested Arrays</li>
-            <li>Objects and Composition</li>
-            <li>DOM Introduction</li>
-            <li>Classes</li>
-            <li>Unit Testing and Error Handling</li>
-            <li>More...</li>
-          </ul>
-        </article>
-
-        <article class="information_container reveal">
-          <h3 class="text_inside_certificates">JavaScript Applications</h3>
-          <ul class="text_certificate scroll-area" tabindex="0" role="region" aria-label="JavaScript Applications – topics">
-            <li>HTTP and REST Services</li>
-            <li>Asynchronous Programming</li>
-            <li>Remote Data and Authentication</li>
-            <li>Single Page Applications</li>
-            <li>Architecture and Testing</li>
-            <li>Client Side Rendering</li>
-            <li>Routing</li>
-            <li>Modular Applications</li>
-            <li>More...</li>
-          </ul>
-        </article>
-
-        <article class="information_container information_container--featured reveal">
-          <h3 class="text_inside_certificates">EXIN Certificate<br>Agile Scrum Foundation</h3>
-          <a class="button_certificate btn btn--small exin" href="Bilder/EXIN.pdf" target="_blank" rel="noopener">Show certificate</a>
-        </article>
-
-        <article class="information_container reveal">
-          <h3 class="text_inside_certificates">Vue.js</h3>
-          <ul class="text_certificate scroll-area" tabindex="0" role="region" aria-label="Vue.js – topics">
-            <li>Reactive Components</li>
-            <li>Vue Router &amp; Vuex</li>
-            <li>Two-Way Data Binding</li>
-            <li>Composition API &amp; Options API</li>
-            <li>Working with Props &amp; Events</li>
-            <li>Lifecycle Hooks</li>
-            <li>Axios Integration</li>
-            <li>Single File Components</li>
-            <li>Slot &amp; Teleport</li>
-            <li>More...</li>
-          </ul>
-        </article>
-
-        <article class="information_container reveal">
-          <h3 class="text_inside_certificates">Laravel</h3>
-          <ul class="text_certificate scroll-area" tabindex="0" role="region" aria-label="Laravel – topics">
-            <li>MVC Architecture</li>
-            <li>Blade Templates</li>
-            <li>Eloquent ORM</li>
-            <li>Routing &amp; Middleware</li>
-            <li>Authentication &amp; Authorization</li>
-            <li>Laravel Artisan CLI</li>
-            <li>RESTful APIs</li>
-            <li>Migrations &amp; Seeders</li>
-            <li>Validation &amp; Error Handling</li>
-            <li>More...</li>
-          </ul>
-        </article>
-
-        <article class="information_container information_container--featured reveal">
-          <h3 class="text_inside_certificates">IHK Vocational Training</h3>
-          <p class="informatik" lang="de">Fachinformatiker für<br>Anwendungsentwicklung (IHK)</p>
-        </article>
+    <!-- Profil -->
+    <section class="section" id="profil">
+      <div class="container split">
+        <div class="reveal">
+          <p class="eyebrow">Profil</p>
+          <h2>Strukturiert wie in der Werkstatt, schnell wie mit KI.</h2>
+          <p class="lead">Ich bin Fachinformatiker für Anwendungsentwicklung (IHK) und habe einen Bachelor in Tourismusmanagement. Heute entwickle ich Web- und Mobile-Apps mit Next.js, React und Laravel, betreue WordPress-Websites und erstelle Designs, Templates und Content KI-gestützt.</p>
+          <p>Bevor ich in die Softwareentwicklung gewechselt bin, habe ich mehrere Jahre als Kfz-Mechatroniker bei Mercedes-Benz-Partnern gearbeitet. Daher kommt meine Arbeitsweise: Fehler erst verstehen, dann sauber lösen und dokumentieren.</p>
+        </div>
+        <ul class="cards reveal">
+          <li class="card">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg>
+            <h3>Web- &amp; Mobile-Apps</h3><p>Next.js, React, React Native, Node.js, Laravel und Vue: von der Anforderung bis zur Auslieferung.</p></li>
+          <li class="card">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.2 4.6 5 .7-3.6 3.5.9 5L12 14.4 7.5 16.8l.9-5L4.8 8.3l5-.7z"/></svg>
+            <h3>KI-gestütztes Design</h3><p>Entwürfe, Templates und Content mit KI erstellen und direkt umsetzen.</p></li>
+          <li class="card">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M12 8V4M8 4h8M9 13h.01M15 13h.01M9 17h6"/></svg>
+            <h3>KI-Agenten &amp; Automatisierung</h3><p>Agenten und Automatisierungen für Geschäftsprozesse konzipieren und bauen.</p></li>
+          <li class="card">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4zM4 9h16M9 9v11"/></svg>
+            <h3>WordPress &amp; ACF</h3><p>Websites pflegen und weiterentwickeln, mit eigenen Feldern, Templates und Content-Strukturen.</p></li>
+        </ul>
       </div>
     </section>
 
-    <!-- Projects section -->
-    <section id="projects" class="section" aria-labelledby="projects-title">
-      <div class="projects_title section-head">
-        <h2 class="section-title" id="projects-title">Projects</h2>
+    <!-- Projekte -->
+    <section class="section section--alt" id="projekte">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Projekte</p>
+          <h2>Ausgewählte Arbeiten</h2>
+        </div>
+
+        <article class="project project--featured reveal">
+          <a class="project__media" href="https://demo-kita.akeyi-worlds.de/start/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img src="assets/kita.jpg" width="615" height="271" alt="" loading="lazy">
+          </a>
+          <div class="project__body">
+            <p class="project__meta">Lean Ocean Software · 2024–2025</p>
+            <h3>Kita-Abenteuer</h3>
+            <p>Ein browserbasiertes Recruiting-Spiel für Kita-Jobs: Bewerberinnen und Bewerber lernen den Beruf spielerisch über Quests kennen. Ich habe an Konzeption und Umsetzung der Spiele-Features mitgearbeitet.</p>
+            <ul class="tags"><li>Vue.js</li><li>Laravel</li><li>MySQL</li></ul>
+            <div class="project__links">
+              <a class="link" href="https://demo-kita.akeyi-worlds.de/start/" target="_blank" rel="noopener">Live-Demo
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project project--featured project--reverse reveal">
+          <a class="project__media" href="https://petaratanasov.github.io/wetter-app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <img src="assets/wetter.jpg" width="760" height="440" alt="" loading="lazy">
+          </a>
+          <div class="project__body">
+            <p class="project__meta">Eigenes Projekt · 2026</p>
+            <h3>Wetter Schweiz</h3>
+            <p>Eine Wetter-App für die Schweiz mit interaktiver Karte, Bergorten mit Schneehöhe und 5-Tage-Vorhersage. Sie ist auf Deutsch, Französisch und Italienisch verfügbar, lässt sich installieren und funktioniert offline. Entwickelt KI-gestützt mit Claude Code.</p>
+            <ul class="tags"><li>JavaScript</li><li>PWA</li><li>Open-Meteo API</li><li>Claude Code</li></ul>
+            <div class="project__links">
+              <a class="link" href="https://petaratanasov.github.io/wetter-app/" target="_blank" rel="noopener">Live-Demo
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+              <a class="link" href="https://github.com/PetarAtanasov/wetter-app" target="_blank" rel="noopener">Code
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            </div>
+          </div>
+        </article>
+
+        <div class="project-grid">
+          <article class="project project--small reveal">
+            <p class="project__meta">Eigenes Projekt</p>
+            <h3>JobTrackr</h3>
+            <p>Bewerbungen verwalten mit Status-Workflow, Tags, Suche und Statistik. Mit Unit-Tests, CI und drei Sprachen (DE, EN, BG).</p>
+            <ul class="tags"><li>Vue 3</li><li>Pinia</li><li>Tailwind</li><li>Vitest</li><li>GitHub Actions</li></ul>
+            <a class="link" href="https://github.com/PetarAtanasov/jobtrackr" target="_blank" rel="noopener">Code ansehen
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          </article>
+          <article class="project project--small reveal">
+            <p class="project__meta">Eigenes Projekt</p>
+            <h3>Budget App</h3>
+            <p>Ein Budget-Manager mit Login, Dashboard und Übersicht über Einnahmen und Ausgaben.</p>
+            <ul class="tags"><li>Laravel</li><li>Vue 3</li><li>Inertia.js</li><li>MySQL</li></ul>
+            <a class="link" href="https://github.com/PetarAtanasov/budget-app" target="_blank" rel="noopener">Code ansehen
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          </article>
+        </div>
       </div>
+    </section>
 
-      <div class="projects_grid">
-        <article class="project_section reveal">
-          <a class="left_site_img" href="https://demo-kita.akeyi-worlds.de/start/" target="_blank" rel="noopener">
-            <img class="form_img" src="Bilder/kita.PNG" alt="Kita-Spiel – open live demo" width="615" height="271" loading="lazy" decoding="async">
-          </a>
-          <div class="right_site_text">
-            <h3 class="name_project">Kita-Spiel</h3>
-            <p class="tindog_text scroll-area" tabindex="0" role="region" aria-label="Kita-Spiel – description">
-              Development of a recruiting game for working in daycare centres (Kitas): “Kita-Abenteuer”.
-              A game with freely selectable quests. Players can explore the
-              daycare centre on their own. Each quest simulates
-              typical challenges of everyday daycare work and gives
-              users a practical insight into the profession.
-            </p>
-            <a class="btn btn--small project_link" href="https://demo-kita.akeyi-worlds.de/start/" target="_blank" rel="noopener">
-              <i class="fas fa-external-link-alt" aria-hidden="true"></i> Live demo
-            </a>
-            <ul class="project_tech" aria-label="Technologies">
-              <li><img class="icons_project" src="iconsSkills/vue.png" alt="Vue" width="225" height="225" loading="lazy"></li>
-              <li><img class="icons_project" src="iconsSkills/laravel.png" alt="Laravel" width="128" height="132" loading="lazy"></li>
+    <!-- Erfahrung -->
+    <section class="section" id="erfahrung">
+      <div class="container split split--wide">
+        <div class="reveal">
+          <p class="eyebrow">Berufserfahrung</p>
+          <h2>Werdegang</h2>
+          <ol class="timeline">
+            <li>
+              <p class="timeline__date">Seit 08/2026</p>
+              <h3>App- &amp; Webentwickler · IT-Konzeption (Praktikum)</h3>
+              <p class="timeline__org">AM Management &amp; Consulting GmbH, Zürich</p>
+              <ul><li>IT-Konzepte und Apps mit Next.js, React, React Native und Node.js</li><li>WordPress-Websites mit ACF, KI-gestütztes Webdesign</li><li>KI-Agenten und Automatisierungen für Geschäftsprozesse</li></ul>
+            </li>
+            <li>
+              <p class="timeline__date">10/2025 – 04/2026</p>
+              <h3>Sachbearbeiter Garantieabwicklung &amp; Fakturierung</h3>
+              <p class="timeline__org">Mercedes-Benz – Südstern-Bölle GmbH, Waldshut-Tiengen</p>
+            </li>
+            <li>
+              <p class="timeline__date">10/2024 – 07/2025</p>
+              <h3>Junior Webentwickler (Praxisphase)</h3>
+              <p class="timeline__org">Lean Ocean Software GmbH, Münster</p>
+              <ul><li>Interaktive, browserbasierte Spiele mit Laravel und Vue.js</li><li>Datenbanken (MySQL) erweitert und optimiert</li><li>Features selbständig released</li></ul>
+            </li>
+            <li>
+              <p class="timeline__date">10/2022 – 05/2023</p>
+              <h3>Webentwicklung (Freelancer)</h3>
+              <p class="timeline__org">Eigene Projekte mit PHP, JavaScript und Laravel</p>
+            </li>
+            <li>
+              <p class="timeline__date">2017 – 2022</p>
+              <h3>Kfz-Mechatroniker</h3>
+              <p class="timeline__org">Walter Hasler AG, Frick · Südstern-Bölle, Titisee-Neustadt</p>
+            </li>
+          </ol>
+        </div>
+        <div class="reveal">
+          <p class="eyebrow">Ausbildung &amp; Zertifikate</p>
+          <h2>Abschlüsse</h2>
+          <ul class="edu">
+            <li><p class="timeline__date">2023 – 2025</p><h3>Fachinformatiker Anwendungsentwicklung (IHK)</h3><p class="timeline__org">GFN GmbH, Donaueschingen · inkl. 10 Monate Praxis</p></li>
+            <li><p class="timeline__date">02/2024</p><h3>EXIN Agile Scrum Foundation</h3><p class="timeline__org">Zertifikat</p></li>
+            <li><p class="timeline__date">2017 – 2020</p><h3>Kfz-Mechatroniker, Nutzfahrzeugtechnik</h3><p class="timeline__org">Gesellenprüfung HWK Freiburg</p></li>
+            <li><p class="timeline__date">2012 – 2016</p><h3>Bachelor in Tourismusmanagement</h3><p class="timeline__org">Wirtschaftsuniversität Varna · Note: sehr gut</p></li>
+          </ul>
+          <blockquote class="quote">
+            <p class="eyebrow eyebrow--lime">Arbeitsweise</p>
+            <p>„Strukturiert wie in der Werkstatt, schnell wie mit KI: erst Fehler verstehen, dann sauber lösen und dokumentieren.“</p>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kenntnisse -->
+    <section class="section section--alt" id="kenntnisse">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Kenntnisse</p>
+          <h2>Tech-Stack &amp; Sprachen</h2>
+        </div>
+        <div class="skills reveal">
+          <div class="skill-group"><h3>KI &amp; Agenten</h3><ul class="tags tags--dark"><li>Claude</li><li>Claude Code</li><li>Agentische Entwicklung</li><li>Prompt Engineering</li><li>Automatisierung</li></ul></div>
+          <div class="skill-group"><h3>Entwicklung</h3><ul class="tags"><li>Next.js</li><li>React</li><li>React Native</li><li>Node.js</li><li>Laravel / PHP</li><li>Vue.js</li><li>JavaScript</li><li>HTML / CSS</li></ul></div>
+          <div class="skill-group"><h3>Web, Design &amp; Content</h3><ul class="tags"><li>WordPress</li><li>ACF</li><li>KI-Design</li><li>Design-Systeme</li><li>Photoshop (Grundlagen)</li></ul></div>
+          <div class="skill-group"><h3>Daten &amp; Schnittstellen</h3><ul class="tags"><li>PostgreSQL</li><li>MySQL</li><li>SQL</li><li>REST-APIs</li></ul></div>
+          <div class="skill-group"><h3>Tools</h3><ul class="tags"><li>Git</li><li>Bitbucket</li><li>Jira</li><li>Confluence</li><li>Slack</li><li>Microsoft 365</li></ul></div>
+          <div class="skill-group">
+            <h3>Sprachen</h3>
+            <ul class="langs">
+              <li><span>Deutsch</span><span class="langs__lvl">C1 · fliessend</span><span class="bar" style="--v:85%"></span></li>
+              <li><span>Englisch</span><span class="langs__lvl">B2</span><span class="bar" style="--v:65%"></span></li>
+              <li><span>Bulgarisch</span><span class="langs__lvl">Muttersprache</span><span class="bar" style="--v:100%"></span></li>
+              <li><span>Russisch</span><span class="langs__lvl">C2</span><span class="bar" style="--v:95%"></span></li>
             </ul>
           </div>
-        </article>
+        </div>
+      </div>
+    </section>
 
-        <article class="project_section reveal">
-          <a class="left_site_img" href="https://petaratanasov.github.io/Registration-Form/" target="_blank" rel="noopener">
-            <img class="form_img" src="Bilder/form.PNG" alt="Registration-Form – open live demo" width="1000" height="666" loading="lazy" decoding="async">
-          </a>
-          <div class="right_site_text">
-            <h3 class="name_project">Registration-Form</h3>
-            <p class="tindog_text scroll-area" tabindex="0" role="region" aria-label="Registration-Form – description">In summary, this script aims to enhance the end-user experience by providing a
-              visual feedback in form of validation. Error, or success messages will be displayed dynamically, guiding
-              an end-user through some input requirements. In case the validation process will get passed, the end-user
-              will be redirected to the next page, incorporating the username as a parameter. This script uses browser's local
-              storage by storing user data temporarily. It won't just retrieve the existing data,
-              it will also put the current used form of data together, and store it back.
-            </p>
-            <a class="btn btn--small project_link" href="https://petaratanasov.github.io/Registration-Form/" target="_blank" rel="noopener">
-              <i class="fas fa-external-link-alt" aria-hidden="true"></i> Live demo
-            </a>
-            <ul class="project_tech" aria-label="Technologies">
-              <li><img class="icons_project" src="iconsSkills/icons8-html-96.png" alt="HTML" width="96" height="96" loading="lazy"></li>
-              <li><img class="icons_project" src="iconsSkills/icons8-css-100.png" alt="CSS" width="100" height="100" loading="lazy"></li>
-              <li><img class="icons_project" src="iconsSkills/icons8-javascript-96.png" alt="JavaScript" width="96" height="96" loading="lazy"></li>
-              <li><img class="icons_project" src="iconsSkills/icons8-github-96.png" alt="GitHub" width="96" height="96" loading="lazy"></li>
-            </ul>
-          </div>
-        </article>
+    <!-- Kontakt -->
+    <section class="contact" id="kontakt">
+      <div class="container contact__inner reveal">
+        <p class="eyebrow eyebrow--lime">Kontakt</p>
+        <h2>Haben Sie ein Projekt oder eine offene Stelle?</h2>
+        <p>Ich freue mich über Ihre Nachricht, per E-Mail oder LinkedIn.</p>
+        <a class="contact__mail" href="mailto:petar.petrov@mail.ch">petar.petrov@mail.ch</a>
+        <div class="hero__cta">
+          <a class="btn btn--lime" href="mailto:petar.petrov@mail.ch">E-Mail schreiben</a>
+          <a class="btn btn--ghost-dark" href="https://www.linkedin.com/in/petar-petrov-857486253/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn--ghost-dark" href="https://github.com/PetarAtanasov" target="_blank" rel="noopener">GitHub</a>
+        </div>
       </div>
     </section>
   </main>
 
-  <!-- Footer section -->
   <footer class="footer">
-    <a class="to-top" href="#home" aria-label="Back to top">
-      <i class="fas fa-arrow-up" aria-hidden="true"></i>
-    </a>
-    <div class="footer_container">
-      <a href="https://www.linkedin.com/in/petar-petrov-857486253/" target="_blank" rel="noopener" aria-label="LinkedIn">
-        <i class="fab fa-linkedin" aria-hidden="true"></i>
-      </a>
-      <a href="https://www.github.com/PetarAtanasov" target="_blank" rel="noopener" aria-label="GitHub">
-        <i class="fab fa-github" aria-hidden="true"></i>
-      </a>
-      <a href="https://www.facebook.com/profile.php?id=100000562401580" target="_blank" rel="noopener" aria-label="Facebook">
-        <i class="fab fa-facebook" aria-hidden="true"></i>
-      </a>
+    <div class="container footer__inner">
+      <p>© <span id="year">2026</span> Petar Petrov</p>
+      <p class="footer__note">Web, Digital &amp; KI-gestütztes Design</p>
     </div>
-    <a class="footer_contact" href="email/index.html">Contact me</a>
-    <p>&copy; 2026 Petar Petrov. All rights reserved.</p>
   </footer>
+
+  <script src="main.js" defer></script>
 </body>
 </html>
