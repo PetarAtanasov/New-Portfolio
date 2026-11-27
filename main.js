@@ -11,6 +11,15 @@ navToggle.addEventListener('click', () => setMenu(!navLinks.classList.contains('
 navLinks.addEventListener('click', (e) => { if (e.target.closest('a')) setMenu(false); });
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setMenu(false); });
 
+// Logo: back to the top of the page
+document.querySelector('.brand').addEventListener('click', (e) => {
+  e.preventDefault();
+  setMenu(false);
+  const smooth = !matchMedia('(prefers-reduced-motion: reduce)').matches;
+  window.scrollTo({ top: 0, behavior: smooth ? 'smooth' : 'auto' });
+  history.replaceState(null, '', location.pathname);
+});
+
 // Theme toggle (light / dark)
 const root = document.documentElement;
 document.getElementById('theme-toggle').addEventListener('click', () => {
