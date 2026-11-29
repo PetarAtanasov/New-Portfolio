@@ -117,6 +117,8 @@
           <h2>Ausgewählte Arbeiten</h2>
         </div>
 
+        <!-- Alle Projektkarten gleich hoch (siehe .projekte in styles.css) -->
+        <div class="projekte">
         <article class="project project--featured reveal">
           <a class="project__media" href="https://demo-kita.akeyi-worlds.de/start/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
             <img src="assets/kita.jpg" width="615" height="271" alt="" loading="lazy">
@@ -140,9 +142,8 @@
           <div class="project__body">
             <p class="project__meta">Eigenes Projekt · 2026</p>
             <h3>Wetter Schweiz</h3>
-            <p>Eine Wetter-App für die Schweiz mit interaktiver Karte, Bergorten mit Schneehöhe, 5-Tage-Vorhersage und Temperatur-Kurve. Sie ist auf Deutsch, Französisch und Italienisch verfügbar, lässt sich installieren und funktioniert offline.</p>
-            <p>Highlight ist ein <strong>KI-Ski-Assistent</strong>: Ein Agent (Claude) ruft selbstständig Tools auf, vergleicht Schnee und Wetter in Skigebieten und empfiehlt eines. Seine Arbeitsschritte sind live sichtbar. Das Backend läuft als Cloudflare Worker mit geschütztem API-Schlüssel, Rate-Limit und Datenschutz. Entwickelt KI-gestützt mit Claude Code.</p>
-            <ul class="tags"><li>JavaScript</li><li>KI-Agent · Claude API</li><li>Cloudflare Workers</li><li>PWA</li><li>Open-Meteo API</li><li>Claude Code</li></ul>
+            <p>Eine Wetter-App für die Schweiz mit interaktiver Karte, Schneehöhen in Bergorten und 5-Tage-Vorhersage, auf Deutsch, Französisch und Italienisch, auch offline nutzbar. Highlight ist ein <strong>KI-Ski-Assistent</strong>: Ein Agent (Claude) ruft selbstständig Tools auf, vergleicht Skigebiete und zeigt seine Arbeitsschritte live. Backend als Cloudflare Worker mit geschütztem API-Schlüssel.</p>
+            <ul class="tags"><li>JavaScript</li><li>Claude API</li><li>Cloudflare Workers</li><li>PWA</li></ul>
             <div class="project__links">
               <a class="link" href="https://petaratanasov.github.io/wetter-app/" target="_blank" rel="noopener">Live-Demo
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
@@ -151,6 +152,7 @@
             </div>
           </div>
         </article>
+        </div>
 
       </div>
     </section>

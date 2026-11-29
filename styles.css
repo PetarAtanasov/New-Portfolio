@@ -181,6 +181,10 @@ svg { width: 1.1em; height: 1.1em; fill: none; stroke: currentColor; stroke-widt
 }
 .project:hover { box-shadow: var(--shadow); }
 .project--featured { display: grid; grid-template-columns: 1.15fr 1fr; margin-bottom: 1.5rem; }
+/* Liste der Projekte: jede Zeile ist so hoch wie die höchste Karte (1fr),
+   damit alle Karten gleich gross sind – egal wie lang ein Text ist */
+.projekte { display: grid; grid-auto-rows: 1fr; gap: 1.5rem; }
+.projekte > .project--featured { margin-bottom: 0; }
 .project--reverse .project__media { order: 2; }
 .project__media { display: block; background: var(--navy); overflow: hidden; }
 .project__media img { width: 100%; height: 100%; object-fit: cover; object-position: top left; transition: transform .5s; }
@@ -264,6 +268,7 @@ svg { width: 1.1em; height: 1.1em; fill: none; stroke: currentColor; stroke-widt
 /* Responsive */
 @media (max-width: 960px) {
   .split, .split--wide, .project--featured { grid-template-columns: 1fr; }
+  .projekte { grid-auto-rows: auto; }  /* untereinander: jede Karte so hoch wie Bild + Text */
   .project--reverse .project__media { order: 0; }
   .project__media img { aspect-ratio: 16 / 8; height: auto; }
   .skills { grid-template-columns: 1fr 1fr; }
