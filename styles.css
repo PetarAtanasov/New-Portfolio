@@ -185,6 +185,8 @@ svg { width: 1.1em; height: 1.1em; fill: none; stroke: currentColor; stroke-widt
 .project__media { display: block; background: var(--navy); overflow: hidden; }
 .project__media img { width: 100%; height: 100%; object-fit: cover; object-position: top left; transition: transform .5s; }
 .project:hover .project__media img { transform: scale(1.03); }
+/* Bilder, deren Wichtigstes rechts liegt (z. B. der KI-Chat): beim Zuschneiden rechts verankern */
+.project__media img.bild-rechts { object-position: top right; transform-origin: top right; }
 .project__body { padding: clamp(1.5rem, 3vw, 2.5rem); display: flex; flex-direction: column; justify-content: center; }
 .project__body h3 { font-size: 1.5rem; margin-bottom: .75rem; }
 .project--featured:last-child { margin-bottom: 0; }
