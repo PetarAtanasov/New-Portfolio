@@ -312,3 +312,18 @@ svg { width: 1.1em; height: 1.1em; fill: none; stroke: currentColor; stroke-widt
   *, *::before, *::after { transition: none !important; animation: none !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* GarantieCheck: illustrierte Agenten-Ausgabe statt Screenshot */
+.gc-mock { display: flex; align-items: center; justify-content: center; padding: clamp(1rem, 3vw, 2rem); background: radial-gradient(circle at 30% 20%, #1c2a4a, var(--navy)); text-decoration: none; }
+.gc-mock__win { width: 100%; max-width: 30rem; background: #0b1222; border: 1px solid #24324f; border-radius: 12px; padding: 1rem 1.1rem; font: 400 .78rem/1.5 var(--font-mono); color: #c9d3e6; box-shadow: 0 20px 40px rgba(0,0,0,.35); transition: transform .5s; }
+.project:hover .gc-mock__win { transform: scale(1.02); }
+.gc-mock .gc-mock__win p { margin: 0 0 .35rem; color: #c9d3e6 !important; }
+.gc-mock .gc-mock__line { display: grid; grid-template-columns: 6.5rem 1fr; gap: .5rem; }
+.gc-mock .gc-mock__win p.gc-mock__bar { display: flex; align-items: center; gap: .35rem; color: #7f8db0 !important; padding-bottom: .6rem; margin-bottom: .7rem !important; border-bottom: 1px solid #24324f; }
+.gc-mock__bar span { width: .55rem; height: .55rem; border-radius: 50%; background: #3a4766; }
+.gc-mock__bar span:nth-child(3) { margin-right: .4rem; }
+.gc-mock .gc-mock__win p.gc-mock__step { color: #8fe3a0 !important; }
+.gc-mock .gc-mock__win p.gc-mock__res { margin-top: .7rem !important; font-weight: 500; color: #c8f031 !important; }
+.gc-mock__line b { font-weight: 500; color: #ffb86b; }
+.badge { display: inline-block; padding: .1rem .5rem; border-radius: 999px; background: #c8f031; color: #0f1729; letter-spacing: .08em; }
+@media (prefers-reduced-motion: reduce) { .project:hover .gc-mock__win { transform: none; } }

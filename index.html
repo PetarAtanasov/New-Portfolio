@@ -120,6 +120,31 @@
         <!-- Alle Projektkarten gleich hoch (siehe .projekte in styles.css) -->
         <div class="projekte">
         <article class="project project--featured reveal">
+          <a class="project__media gc-mock" href="https://github.com/PetarAtanasov/garantiecheck" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
+            <div class="gc-mock__win">
+              <p class="gc-mock__bar"><span></span><span></span><span></span>GarantieCheck · Fall GC-0007</p>
+              <p class="gc-mock__step">✓ Regelprüfung (Code): Garantiezeit, Pflichtfelder</p>
+              <p class="gc-mock__step">✓ Tool: fehlercode_pruefen(P0300)</p>
+              <p class="gc-mock__step">✓ Tool: regel_nachschlagen(R2)</p>
+              <p class="gc-mock__res">Ergebnis: Nicht vollständig</p>
+              <p class="gc-mock__line"><b>Lücke</b> R4: Foto des beschädigten Teils fehlt</p>
+              <p class="gc-mock__line"><b>Widerspruch</b> Fehlercode passt nicht zur Baugruppe</p>
+              <p class="gc-mock__line"><b>Rückfrage</b> Welches Zündmodul wurde getauscht?</p>
+            </div>
+          </a>
+          <div class="project__body">
+            <p class="project__meta">Eigenes Projekt · <span class="badge">In Entwicklung</span></p>
+            <h3>GarantieCheck</h3>
+            <p>Ein <strong>KI-Agent für die Vorprüfung von Kfz-Garantiefällen</strong>, entstanden aus meiner Erfahrung in Werkstatt und Garantieabwicklung. Feste Regeln wie Garantiezeit, Pflichtfelder und Fehlercodes prüft normaler Code. Danach sucht Claude mit eigenen Tools nach inhaltlichen Lücken und Widersprüchen und formuliert Rückfragen an die Werkstatt. Geplant: RAG über Garantiebedingungen mit Quellenangabe, Evals und ein eigener MCP-Server.</p>
+            <ul class="tags"><li>Next.js</li><li>TypeScript</li><li>Claude API</li><li>PostgreSQL</li><li>Drizzle</li><li>Vitest</li></ul>
+            <div class="project__links">
+              <a class="link" href="https://github.com/PetarAtanasov/garantiecheck" target="_blank" rel="noopener">Code
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project project--featured project--reverse reveal">
           <a class="project__media" href="https://demo-kita.akeyi-worlds.de/start/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
             <img src="assets/kita.jpg" width="615" height="271" alt="" loading="lazy">
           </a>
@@ -135,7 +160,7 @@
           </div>
         </article>
 
-        <article class="project project--featured project--reverse reveal">
+        <article class="project project--featured reveal">
           <a class="project__media" href="https://petaratanasov.github.io/wetter-app/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
             <img class="bild-rechts" src="assets/wetter.jpg" width="760" height="440" alt="" loading="lazy">
           </a>
