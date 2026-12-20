@@ -271,6 +271,7 @@ svg { width: 1.1em; height: 1.1em; fill: none; stroke: currentColor; stroke-widt
   .projekte { grid-auto-rows: auto; }  /* untereinander: jede Karte so hoch wie Bild + Text */
   .project--reverse .project__media { order: 0; }
   .project__media img { aspect-ratio: 16 / 8; height: auto; }
+  .gc-mock { aspect-ratio: 16 / 8; overflow: hidden; }
   .skills { grid-template-columns: 1fr 1fr; }
   .facts__list { grid-template-columns: 1fr 1fr; }
 }
@@ -326,4 +327,13 @@ svg { width: 1.1em; height: 1.1em; fill: none; stroke: currentColor; stroke-widt
 .gc-mock .gc-mock__win p.gc-mock__res { margin-top: .7rem !important; font-weight: 500; color: #c8f031 !important; }
 .gc-mock__line b { font-weight: 500; color: #ffb86b; }
 .badge { display: inline-block; padding: .1rem .5rem; border-radius: 999px; background: #c8f031; color: #0f1729; letter-spacing: .08em; }
+@media (max-width: 600px) {
+  .gc-mock { padding: .75rem; }
+  .gc-mock__win { padding: .6rem .75rem; font-size: .6rem; line-height: 1.35; }
+  .gc-mock .gc-mock__win p { margin-bottom: .2rem; }
+  .gc-mock .gc-mock__win p.gc-mock__bar { padding-bottom: .35rem; margin-bottom: .35rem !important; }
+  .gc-mock .gc-mock__win p.gc-mock__step { display: none; }
+  .gc-mock .gc-mock__win p.gc-mock__res { margin-top: 0 !important; }
+  .gc-mock .gc-mock__line { grid-template-columns: 4.6rem 1fr; gap: .3rem; }
+}
 @media (prefers-reduced-motion: reduce) { .project:hover .gc-mock__win { transform: none; } }
